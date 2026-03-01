@@ -1,0 +1,27 @@
+# Targets cache — regenerate with tar_make()
+_targets/
+
+# R outputs
+outputs/
+*.html          # rendered reports (regenerate with tar_make())
+
+# renv library (large — restored from renv.lock)
+renv/library/
+renv/python/
+renv/staging/
+
+# R session artifacts
+.Rhistory
+.RData
+.Rproj.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Raw data (optionally ignore large CSVs; commit small ones)
+# data/*.csv    # uncomment if you don't want to commit CSV files
+
+# IDE
+.vscode/
+.idea/
